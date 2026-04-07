@@ -1,0 +1,751 @@
+{
+  "jobId": "j-003",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-023",
+      "candidateName": "Rania Ayman",
+      "score": 0.925,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility",
+        "Design Tokens",
+        "Monorepos"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Design Tokens, Monorepos",
+          "weight": 0.075
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "7.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.075,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Storybook, Accessibility.",
+          "Also matches nice-to-have skills: Design Tokens, Monorepos.",
+          "Experience meets threshold (7 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Visual Regression Testing to improve fit quickly."
+        ]
+      },
+      "summary": "Rania Ayman matches 4/4 must-have and 2/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-001",
+      "candidateName": "Lina Hassan",
+      "score": 0.8538,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Design Tokens",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Storybook, Accessibility.",
+          "Experience meets threshold (4 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Lina Hassan matches 4/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-007",
+      "candidateName": "Nour Adel",
+      "score": 0.8538,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook, Accessibility",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Design Tokens",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Storybook, Accessibility.",
+          "Experience meets threshold (4 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Nour Adel matches 4/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-014",
+      "candidateName": "Mohamed Hany",
+      "score": 0.6412,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Storybook"
+      ],
+      "missingMustHaveSkills": [
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Storybook",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Accessibility",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Accessibility",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Storybook.",
+          "Experience meets threshold (5 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Accessibility.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Accessibility.",
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Mohamed Hany matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-018",
+      "candidateName": "Heba Salah",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (5 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook.",
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Heba Salah matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-027",
+      "candidateName": "Rawan Tamer",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (4 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook.",
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Rawan Tamer matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-030",
+      "candidateName": "Amr Fekry",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (8 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook.",
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Amr Fekry matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-011",
+      "candidateName": "Mai Sherif",
+      "score": 0.5875,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 4.0",
+          "weight": 0.15
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.15000000000000002,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules.",
+          "Experience is below the minimum (3 vs 4)."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook.",
+          "Add one practical demo using Design Tokens to improve fit quickly.",
+          "Highlight ownership scope and measurable impact from recent projects."
+        ]
+      },
+      "summary": "Mai Sherif matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-020",
+      "candidateName": "Aya Khaled",
+      "score": 0.5875,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing",
+        "Css Modules"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 4.0",
+          "weight": 0.15
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing, Css Modules",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.15000000000000002,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing, Css Modules.",
+          "Experience is below the minimum (3 vs 4)."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook.",
+          "Add one practical demo using Design Tokens to improve fit quickly.",
+          "Highlight ownership scope and measurable impact from recent projects."
+        ]
+      },
+      "summary": "Aya Khaled matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-004",
+      "candidateName": "Youssef Abdelrahman",
+      "score": 0.4663,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Css Modules"
+      ],
+      "missingMustHaveSkills": [
+        "Storybook",
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "Design Tokens",
+        "Monorepos",
+        "Visual Regression Testing"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Storybook, Accessibility",
+          "weight": -0.125
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Css Modules",
+          "weight": 0.0375
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6.0 years vs minimum 4.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Storybook",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Design Tokens, Monorepos, Visual Regression Testing",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.3,
+        "nice_to_have": 0.0375,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.125
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: Css Modules.",
+          "Experience meets threshold (6 years >= 4)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Storybook, Accessibility.",
+          "Missing nice-to-have skills: Design Tokens, Monorepos, Visual Regression Testing."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Storybook, Accessibility.",
+          "Add one practical demo using Design Tokens to improve fit quickly."
+        ]
+      },
+      "summary": "Youssef Abdelrahman matches 2/4 must-have and 1/4 nice-to-have skills."
+    }
+  ],
+  "meta": {
+    "approach": "baseline-v1-deterministic",
+    "generatedAt": "2026-04-07T20:57:35.726850+00:00",
+    "warnings": []
+  }
+}

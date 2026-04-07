@@ -1,0 +1,758 @@
+{
+  "jobId": "j-005",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-011",
+      "candidateName": "Mai Sherif",
+      "score": 0.72,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility",
+        "React Hook Form",
+        "Zod"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Hook Form, Zod",
+          "weight": 0.075
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Forms, Error Handling",
+          "weight": 0.0075
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.075,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0075,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Also matches nice-to-have skills: React Hook Form, Zod.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using Error Handling to improve fit quickly."
+        ]
+      },
+      "summary": "Mai Sherif matches 3/4 must-have and 2/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-001",
+      "candidateName": "Lina Hassan",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Lina Hassan matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-007",
+      "candidateName": "Nour Adel",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Nour Adel matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-018",
+      "candidateName": "Heba Salah",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (5 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Heba Salah matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-020",
+      "candidateName": "Aya Khaled",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Aya Khaled matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-023",
+      "candidateName": "Rania Ayman",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "7.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (7 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Rania Ayman matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-027",
+      "candidateName": "Rawan Tamer",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Rawan Tamer matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-028",
+      "candidateName": "Khaled Nassar",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Forms"
+      ],
+      "missingMustHaveSkills": [
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Forms",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Accessibility",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Forms.",
+          "Experience meets threshold (5 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Accessibility.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Accessibility.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Khaled Nassar matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-030",
+      "candidateName": "Amr Fekry",
+      "score": 0.6375,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "Forms"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling",
+        "Vitest"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, Accessibility",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling, Vitest",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, Accessibility.",
+          "Experience meets threshold (8 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling, Vitest."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Amr Fekry matches 3/4 must-have and 0/4 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-016",
+      "candidateName": "Adham Ehab",
+      "score": 0.4625,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [
+        "Forms",
+        "Accessibility"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Hook Form",
+        "Zod",
+        "Error Handling"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.3
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Forms, Accessibility",
+          "weight": -0.125
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.0375
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Hook Form, Zod, Error Handling",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.3,
+        "nice_to_have": 0.0375,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.125
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: Vitest.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Forms, Accessibility.",
+          "Missing nice-to-have skills: React Hook Form, Zod, Error Handling."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Forms, Accessibility.",
+          "Add one practical demo using React Hook Form to improve fit quickly."
+        ]
+      },
+      "summary": "Adham Ehab matches 2/4 must-have and 1/4 nice-to-have skills."
+    }
+  ],
+  "meta": {
+    "approach": "baseline-v1-deterministic",
+    "generatedAt": "2026-04-07T20:57:35.726850+00:00",
+    "warnings": []
+  }
+}

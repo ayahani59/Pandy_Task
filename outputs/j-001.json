@@ -1,0 +1,741 @@
+{
+  "jobId": "j-001",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-010",
+      "candidateName": "Ahmed Saad",
+      "score": 0.85,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS, React Router.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Ahmed Saad matches 4/4 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-015",
+      "candidateName": "Reem Hossam",
+      "score": 0.85,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS, React Router.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Reem Hossam matches 4/4 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-019",
+      "candidateName": "Mostafa Rashed",
+      "score": 0.85,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS, React Router.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Mostafa Rashed matches 4/4 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-025",
+      "candidateName": "Nada Mahmoud",
+      "score": 0.83,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Router",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS, React Router",
+          "weight": 0.6
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_mismatch",
+          "evidence": "location mismatch",
+          "weight": 0.0
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.6,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.0,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS, React Router.",
+          "Also matches nice-to-have skills: Vitest.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing nice-to-have skills: Accessibility, Storybook, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Nada Mahmoud matches 4/4 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-001",
+      "candidateName": "Lina Hassan",
+      "score": 0.7008,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility",
+        "Storybook"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility, Storybook",
+          "weight": 0.06
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Design Tokens",
+          "weight": 0.0033
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.06,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.003333333333333333,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: Accessibility, Storybook.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Vitest to improve fit quickly."
+        ]
+      },
+      "summary": "Lina Hassan matches 3/4 must-have and 2/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-018",
+      "candidateName": "Heba Salah",
+      "score": 0.6975,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Storybook",
+        "Vitest",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility, React Query",
+          "weight": 0.06
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Storybook, Vitest, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.06,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: Accessibility, React Query.",
+          "Experience meets threshold (5 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Storybook, Vitest, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Storybook to improve fit quickly."
+        ]
+      },
+      "summary": "Heba Salah matches 3/4 must-have and 2/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-011",
+      "candidateName": "Mai Sherif",
+      "score": 0.6675,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Storybook, Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: Accessibility.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Storybook to improve fit quickly."
+        ]
+      },
+      "summary": "Mai Sherif matches 3/4 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-016",
+      "candidateName": "Adham Ehab",
+      "score": 0.6675,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Vitest"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Vitest",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: Vitest.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Accessibility, Storybook, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Adham Ehab matches 3/4 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-020",
+      "candidateName": "Aya Khaled",
+      "score": 0.6675,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Storybook",
+        "Vitest",
+        "React Query",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Accessibility",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Storybook, Vitest, React Query, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: Accessibility.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Storybook, Vitest, React Query, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Storybook to improve fit quickly."
+        ]
+      },
+      "summary": "Aya Khaled matches 3/4 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-021",
+      "candidateName": "Hany Gamal",
+      "score": 0.6675,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "React Router"
+      ],
+      "missingNiceToHaveSkills": [
+        "Accessibility",
+        "Storybook",
+        "Vitest",
+        "Design Tokens"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript, CSS",
+          "weight": 0.45
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "React Router",
+          "weight": -0.0625
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "Accessibility, Storybook, Vitest, Design Tokens",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.44999999999999996,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.0625
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript, CSS.",
+          "Also matches nice-to-have skills: React Query.",
+          "Experience meets threshold (6 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: React Router.",
+          "Missing nice-to-have skills: Accessibility, Storybook, Vitest, Design Tokens."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering React Router.",
+          "Add one practical demo using Accessibility to improve fit quickly."
+        ]
+      },
+      "summary": "Hany Gamal matches 3/4 must-have and 1/5 nice-to-have skills."
+    }
+  ],
+  "meta": {
+    "approach": "baseline-v1-deterministic",
+    "generatedAt": "2026-04-07T20:57:35.711226+00:00",
+    "warnings": []
+  }
+}

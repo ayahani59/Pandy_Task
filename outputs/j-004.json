@@ -1,0 +1,772 @@
+{
+  "jobId": "j-004",
+  "topK": 10,
+  "results": [
+    {
+      "candidateId": "c-018",
+      "candidateName": "Heba Salah",
+      "score": 0.5967,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: React Query.",
+          "Experience meets threshold (5 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Heba Salah matches 2/3 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-021",
+      "candidateName": "Hany Gamal",
+      "score": 0.5967,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: React Query.",
+          "Experience meets threshold (6 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Hany Gamal matches 2/3 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-024",
+      "candidateName": "Eslam Samir",
+      "score": 0.5967,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "Performance"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "Url State"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "Performance",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, React Query, Url State",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: Performance.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, Url State."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Eslam Samir matches 2/3 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-026",
+      "candidateName": "Hossam Yasser",
+      "score": 0.5967,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: React Query.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Hossam Yasser matches 2/3 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-030",
+      "candidateName": "Amr Fekry",
+      "score": 0.5967,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "React Query"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "React Query",
+          "weight": 0.03
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "8.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.03,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: React Query.",
+          "Experience meets threshold (8 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Amr Fekry matches 2/3 must-have and 1/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-005",
+      "candidateName": "Mariam Fathy",
+      "score": 0.5842,
+      "matchedSkills": [
+        "React",
+        "TypeScript",
+        "D3",
+        "Recharts"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "React Query",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "D3, Recharts",
+          "weight": 0.06
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_mismatch",
+          "evidence": "location mismatch",
+          "weight": 0.0
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Data Visualization, Performance",
+          "weight": 0.0075
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "React Query, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.06,
+        "experience": 0.2,
+        "location": 0.0,
+        "text_evidence_bonus": 0.0075,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Also matches nice-to-have skills: D3, Recharts.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: React Query, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using React Query to improve fit quickly."
+        ]
+      },
+      "summary": "Mariam Fathy matches 2/3 must-have and 2/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-001",
+      "candidateName": "Lina Hassan",
+      "score": 0.5704,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "4.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Performance",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, React Query, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Experience meets threshold (4 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Lina Hassan matches 2/3 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-020",
+      "candidateName": "Aya Khaled",
+      "score": 0.5704,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "3.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "text_evidence_bonus",
+          "evidence": "Performance",
+          "weight": 0.0037
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, React Query, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.00375,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Experience meets threshold (3 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Aya Khaled matches 2/3 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-004",
+      "candidateName": "Youssef Abdelrahman",
+      "score": 0.5667,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "6.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, React Query, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Experience meets threshold (6 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Youssef Abdelrahman matches 2/3 must-have and 0/5 nice-to-have skills."
+    },
+    {
+      "candidateId": "c-006",
+      "candidateName": "Kareem Mostafa",
+      "score": 0.5667,
+      "matchedSkills": [
+        "React",
+        "TypeScript"
+      ],
+      "missingMustHaveSkills": [
+        "Data Visualization"
+      ],
+      "missingNiceToHaveSkills": [
+        "D3",
+        "Recharts",
+        "React Query",
+        "Url State",
+        "Performance"
+      ],
+      "reasons": [
+        {
+          "type": "must_have_match",
+          "evidence": "React, TypeScript",
+          "weight": 0.4
+        },
+        {
+          "type": "must_have_gap_penalty",
+          "evidence": "Data Visualization",
+          "weight": -0.0833
+        },
+        {
+          "type": "nice_to_have_match",
+          "evidence": "No nice-to-have skills matched",
+          "weight": 0.0
+        },
+        {
+          "type": "experience_fit",
+          "evidence": "5.0 years vs minimum 3.0",
+          "weight": 0.2
+        },
+        {
+          "type": "location_match",
+          "evidence": "location match",
+          "weight": 0.05
+        },
+        {
+          "type": "nice_to_have_gaps",
+          "evidence": "D3, Recharts, React Query, Url State, Performance",
+          "weight": 0.0
+        }
+      ],
+      "scoreBreakdown": {
+        "must_have": 0.39999999999999997,
+        "nice_to_have": 0.0,
+        "experience": 0.2,
+        "location": 0.05,
+        "text_evidence_bonus": 0.0,
+        "missing_must_penalty": 0.08333333333333333
+      },
+      "insights": {
+        "strengths": [
+          "Covers must-have skills: React, TypeScript.",
+          "Experience meets threshold (5 years >= 3)."
+        ],
+        "skillGaps": [
+          "Missing must-have skills: Data Visualization.",
+          "Missing nice-to-have skills: D3, Recharts, React Query, Url State, Performance."
+        ],
+        "recommendedNextSteps": [
+          "Prioritize projects or coursework covering Data Visualization.",
+          "Add one practical demo using D3 to improve fit quickly."
+        ]
+      },
+      "summary": "Kareem Mostafa matches 2/3 must-have and 0/5 nice-to-have skills."
+    }
+  ],
+  "meta": {
+    "approach": "baseline-v1-deterministic",
+    "generatedAt": "2026-04-07T20:57:35.726850+00:00",
+    "warnings": []
+  }
+}
